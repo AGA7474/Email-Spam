@@ -25,6 +25,10 @@ Confusion Matrix:
 
 168 non-spam emails were flagged as spam, and 380 spam emails were missed. For a spam filter the false positives matter more than the misses, which is the first thing I would tune.
 
+## Data
+
+Trained on the Spam Email Classification Dataset by Puru Singhvi on Kaggle (https://www.kaggle.com/datasets/purusinghvi/email-spam-classification-dataset), listed there as MIT. It combines the 2007 TREC Public Spam Corpus and the Enron-Spam dataset, which have their own terms. The CSV is not included in this repo. The MIT licence of this repo covers my code only, not the dataset.
+
 ## How it works
 
 1. **Data**: `Spam Email Classifier.csv`, two columns, `text` and `label` (`1` = spam, `0` = not spam), 83,448 rows with no missing values in the final frame.
